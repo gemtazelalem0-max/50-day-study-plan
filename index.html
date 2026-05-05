@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50-Day Entrance Exam Study Planner</title>
+    <meta name="description" content="Personalized 50-day study plan for the 2018 Ethiopian Grade 12 Entrance Exam.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Onboarding View -->
+        <section id="view-onboarding" class="view">
+            <div class="onboarding-card">
+                <h1>Your 50-Day Study Plan</h1>
+                <p>2018 Ethiopian Grade 12 Entrance Exam</p>
+                <form id="onboarding-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="start-date">Start Date</label>
+                        <input type="date" id="start-date" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Start My Plan</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Plan View -->
+        <section id="view-plan" class="view">
+            <header class="header">
+                <h1 id="greeting">Hello, Student</h1>
+                <p id="exam-countdown">Exam in 50 days</p>
+            </header>
+
+            <div class="progress-section">
+                <div class="progress-container">
+                    <div class="progress-bar-bg">
+                        <div id="progress-bar" class="progress-bar-fill"></div>
+                    </div>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-pill" id="stat-done">0 done</div>
+                    <div class="stat-pill" id="stat-remaining">50 remaining</div>
+                    <div class="stat-pill" id="stat-streak">0 day streak</div>
+                </div>
+            </div>
+
+            <nav class="tabs">
+                <span class="tab active" data-filter="all">All</span>
+                <span class="tab" data-filter="today">Today</span>
+                <span class="tab" data-filter="upcoming">Upcoming</span>
+                <span class="tab" data-filter="completed">Completed</span>
+            </nav>
+
+            <div id="cards-list" class="cards-list">
+                <!-- Day cards will be injected here -->
+            </div>
+        </section>
+
+        <!-- Complete View -->
+        <section id="view-complete" class="view">
+            <div class="celebration">🎓</div>
+            <h1 id="complete-greeting">Congratulations!</h1>
+            <p id="complete-message">You've completed your 50-day study plan.</p>
+            <p id="complete-exam-info" style="margin-top: 2rem; font-weight: 600;"></p>
+        </section>
+    </div>
+
+    <!-- Scripts -->
+    <script src="topics.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
